@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitte — Specialty Coffee</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header>
+ <a href="#showcase" class="logo">Mitte<span>.</span></a>
+ <nav id="nav"><a href="#showcase">3D Showcase</a><a href="#menu">Menu</a><a href="#atmosphere">Atmosphere</a><a href="#visit">Visit</a></nav>
+ <div class="tools"><div class="social"></div><button id="order" class="dark"><i data-icon="bag"></i>Order <b id="count">0</b></button><button id="toggle" aria-expanded="false" aria-label="Navigation"><i data-icon="bars"></i></button></div>
+</header>
+<main>
+<section id="showcase">
+ <div class="stage">
+  <div class="visual">
+   <div id="viewer" tabindex="0" role="group" aria-label="Rotate with drag or arrow keys"><img id="fallback" alt=""><canvas></canvas><div class="vapor"><i></i><i></i><i></i><i></i></div></div>
+   <div class="hint"><i data-icon="spin"></i>Drag 180° to discover next drink</div>
+  </div>
+  <article id="details" aria-live="polite"></article>
+ </div>
+ <div class="rail">
+  <button id="prev" class="circle" aria-label="Previous item"><i data-icon="left"></i></button>
+  <div id="thumbs"></div>
+  <button id="next" class="circle" aria-label="Next item"><i data-icon="right"></i></button>
+ </div>
+ <a class="explore" href="#menu"><i data-icon="down"></i>Full menu</a>
+ <div class="position"><strong id="index">01</strong><progress max="13" value="1"></progress>13</div>
+</section>
+<section id="menu" class="block"><small>Fresh from the bar</small><h2>Our menu</h2><div id="filters"></div><div id="grid"></div></section>
+<section id="atmosphere" class="block"><img src="cafe.png" loading="lazy" alt="Sunlit cedar coffee bar at Mitte"><div><small>Our atmosphere</small><h2>Slow mornings</h2><p>Sunlight moves across the cedar counter. The grinder hums, milk folds into espresso, and for a moment the city feels a little further away.</p><p>We choose specialty beans for their sweetness and balance, then dial in each roast by taste. Take the window seat and stay a while.</p></div></section>
+</main>
+<footer id="visit" class="block"><div><small>Visit Mitte</small><h2>Come by</h2></div><div id="contacts"></div><div class="social"></div><div id="copyright"></div></footer>
+<dialog aria-labelledby="cartTitle"><div class="row"><h2 id="cartTitle">Your order</h2><button class="circle" aria-label="Close order" id="close">×</button></div>
+<div id="items"></div><label for="notes">Order notes</label><textarea id="notes" rows="3" maxlength="300" placeholder="Anything we should know?"></textarea>
+<div class="row total">Total <strong id="sum"></strong></div><p id="send">Review and send your order in</p><div class="social"></div>
+<button id="continue">Continue browsing</button></dialog>
+</body></html>
+
