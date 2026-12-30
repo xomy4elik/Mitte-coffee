@@ -25,3 +25,6 @@ const SITE_CONFIG = {
   phone: "+79000000000", // Change to your Telegram/WhatsApp number
   // ...
 };
+## Notes
+- This is a concept website template with placeholder contact details.
+- Interior and table visuals (`cafe.png`, `table.png`) were generated with AI.
